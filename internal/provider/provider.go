@@ -104,6 +104,7 @@ func Provider() *schema.Provider {
 			"gocd_artifact_store":        resourceArtifactStore(),
 			"gocd_role":                  resourceRole(),
 			"gocd_pipeline_group":        resourcePipelineGroup(),
+			"gocd_system_admin_user":     resourceSystemAdminUser(),
 		},
 
 		DataSourcesMap: map[string]*schema.Resource{
